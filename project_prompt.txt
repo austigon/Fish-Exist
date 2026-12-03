@@ -1,0 +1,29 @@
+This is an open-ended project with the goal to leverage the power of a Vision Foundation Model (VFM) or Vision-Language Model (VLM) to solve a self-selected, tangible, real-world problem.
+
+You will be expected to identify a practical challenge, define a solution using state-of-the-art foundation models (like SAM2, CLIP, DINOv3, or any VFM or VLM of your choice), implement your system, and evaluate its effectiveness in a real-world scenario.
+
+CLIP:
+https://github.com/openai/CLIP
+
+SAM2: 
+https://github.com/facebookresearch/sam2
+
+DINOv3
+https://github.com/facebookresearch/dinov3
+
+Gemma 3 / Gemma 4
+https://ai.google.dev/gemma/docs/core/model_card_4
+
+Paligemma:
+https://huggingface.co/blog/paligemma
+
+Students can select to work individually or work in a group of at most two members. Both group members will receive the same score for this project.
+
+Each student is required to present in class on 12/03 (in class) or 12/08 (1:30-3:20pm). If you work in a group, your team only need to present once.
+
+The presentation will last 6 minutes, including Q and A. 
+
+This project will contribute 25% to your final grade based on the presentation (7%) and the project quality (18%). 
+
+Your project submission should be a zip file, including your presentation slides, your code and one or two testing examples, and a final project report. You do not need to submit the code or model files of the public model used in your project. Only your own code need to be submitted. The project report should include the description of the problem, your approach, and the experimental results. For a group project, only one member needs to submit the project while the other member only needs to submit a text file with the following statement: "This is a group project with Student A". Replace "Student A" with the name of your team member who submits the project. 
+

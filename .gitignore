@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Dataset (14 GB — too big for GitHub; re-download instead)
+data/DeepFish/
+data/DeepFish.tar
